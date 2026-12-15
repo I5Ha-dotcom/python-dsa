@@ -16,5 +16,6 @@ def initialize_array(length : int,value: T| None = None)-> list[T | None]:
   return [value for _ in range(length)]
 
 def initialize_with(length:int,factory: Callable[[int]],T) -> list[T]:
-  if isisntance(length,bool) or 
+  if isisntance(length,bool) or not isinstance(length,int):
+    raise ValueError("length
 
